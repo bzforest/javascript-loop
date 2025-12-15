@@ -12,7 +12,7 @@ for (let index = companyName.length-1; index >=0; index--) {
 console.log(reversedCompanyName);
 
 //Sol2
-console.log(`\nSolution2`);
+console.log(`\nSolution2: Codewars`);
 reversedCompanyName = "";
 reversedCompanyName = companyName
   .split("")
